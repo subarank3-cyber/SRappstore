@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SR App Store</title>
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;600;700&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<meta name="description" content="Discover verified Android apps. Download and publish apps directly through SR App Store.">
+<meta name="theme-color" content="#2563eb">
+<link rel="icon" href="images/sr-logo.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SR App Store - Official Platform">
+<meta property="og:description" content="Discover verified Android apps. Download and publish apps directly through SR App Store.">
+<meta property="og:site_name" content="SR App Store">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SR App Store - Official Platform">
+<meta name="twitter:description" content="Discover verified Android apps through SR App Store.">
+<!-- DEPLOYMENT: after images/og-image.png is replaced with a clean 1200x630 image,
+     replace YOUR_SITE_URL (example: https://username.github.io/repo) and remove this comment's start and end lines.
+<link rel="canonical" href="YOUR_SITE_URL/">
+<meta property="og:url" content="YOUR_SITE_URL/">
+<meta property="og:image" content="YOUR_SITE_URL/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="YOUR_SITE_URL/images/og-image.png">
+-->
+</head>
+<body>
+<svg hidden>
+ <symbol id="tg" viewBox="0 0 24 24"><path d="M22 3 2 10.8l5.6 2 2.2 7.2 3.3-3.6 5.2 3.9zM9 12.5 17.5 7l-6.8 7.4-.6 3z"/></symbol>
+ <symbol id="dl" viewBox="0 0 24 24"><path d="M10 3h4v8h4l-6 6-6-6h4zM4 18h16v3H4z"/></symbol>
+ <symbol id="droid" viewBox="0 0 24 14"><path d="M0 14a12 11 0 0 1 3.8-8L2 2.6l1.2-.7L5 5a12 12 0 0 1 14 0l1.8-3.1 1.2.7L20.200 6A12 11 0 0 1 24 14zM7 11a1.2 1.2 0 1 0 0-2.400 1.2 1.2 0 0 0 0 2.400zm10 0a1.2 1.2 0 1 0 0-2.400 1.2 1.2 0 0 0 0 2.400z" fill-rule="evenodd"/></symbol>
+ <symbol id="bolt" viewBox="0 0 24 24"><path d="M14 1 4 14h7l-1 9 10-13h-7z"/></symbol>
+ <symbol id="shield" viewBox="0 0 24 24"><path d="M12 1 3 5v6c0 6 4 10 9 12 5-2 9-6 9-12V5zm0 3 6 2.700V11c0 4-2.500 7.500-6 9z" fill-rule="evenodd"/></symbol>
+ <symbol id="head" viewBox="0 0 24 24"><path d="M12 2a9 9 0 0 0-9 9v7h5v-7H5a7 7 0 0 1 14 0h-3v7h3v1h-6v3h8V11a9 9 0 0 0-9-9z"/></symbol>
+ <symbol id="info" viewBox="0 0 24 24"><path d="M12 1a11 11 0 1 0 0 22 11 11 0 0 0 0-22zm2 17h-4v-8h4zm-2-10a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/></symbol>
+</svg>
+<canvas id="bg"></canvas>
+
+<header>
+ <img src="images/sr-logo.png" alt="SR App Store logo" class="logo">
+ <div class="brand"><b>SR APP <span>STORE</span></b><small>OFFICIAL PLATFORM</small></div>
+ <a class="channel tg" href="https://t.me/sr_app_store"><svg><use href="#tg"/></svg>चैनल</a>
+ <button id="menuBtn" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
+ <nav id="menu" hidden>
+  <a href="#home">होम</a><a href="#features">फ़ीचर्स</a><a href="#preview">ऐप प्रीव्यू</a>
+  <a class="apk">ऐप डाउनलोड करें</a><a class="tg">Telegram जॉइन करें</a>
+ </nav>
+</header>
+
+<main>
+ <section id="home">
+  <p class="badge">Android APK Store • Fast Downloads • Easy Publishing</p>
+  <h1>डिस्कवर करें।<br><span>हर ज़रूरत के लिए बेहतरीन Apps।</span></h1>
+  <p class="lead">SR App Store एक fast और clean Android APK store है।<br>यहाँ developers अपने apps publish और users direct download कर सकते हैं।<br>Instant updates और support के लिए Telegram (t.me/sr_app_store) join करो।</p>
+  <a class="btn main apk"><svg class="droid"><use href="#droid"/></svg><span>ऑफिशियल ऐप डाउनलोड करें<small>25 MB • Android 7.0+ के लिए</small></span></a>
+  <a class="btn ghost tg"><svg><use href="#tg"/></svg>Telegram जॉइन करें</a>
+ </section>
+
+ <section id="features">
+  <div><svg><use href="#bolt"/></svg>Instant App Downloads</div>
+  <div><svg><use href="#shield"/></svg>Verified APK Collection</div>
+  <div><svg><use href="#head"/></svg>Developer &amp; User Support</div>
+  <div><svg><use href="#info"/></svg>Easy APK Publishing</div>
+ </section>
+
+ <section id="preview">
+  <svg class="orbit" viewBox="0 0 360 260" preserveAspectRatio="none"><ellipse cx="180" cy="130" rx="200" ry="80" transform="rotate(-18 180 130)"/></svg>
+  <div class="phone"><div class="screen"><img src="images/phone-banner.png" alt="SR App Store app banner"></div><i></i></div>
+ </section>
+</main>
+
+<footer>
+ <img src="images/sr-logo.png" alt="" class="logo">
+ <div><b>SR App Store</b><small>• Android APK Store</small></div>
+ <a class="get apk"><svg><use href="#dl"/></svg>ऐप पाएं</a>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
